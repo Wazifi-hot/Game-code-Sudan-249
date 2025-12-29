@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Code Sudan - الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f5f5f5; margin:0; padding:0; }
+        header { background-color:#ff4500; color:#fff; padding:20px; text-align:center; }
+        nav { background-color:#333; }
+        nav a { color:#fff; padding:15px; display:inline-block; text-decoration:none; }
+        nav a:hover { background-color:#444; }
+        .container { padding:20px; }
+        .game-card { display:inline-block; width:200px; margin:10px; background:#fff; border-radius:10px; box-shadow:0 0 5px rgba(0,0,0,0.2); text-align:center; padding:15px; }
+        .game-card img { width:100%; border-radius:10px; }
+        .game-card button { background:#ff4500; color:#fff; border:none; padding:10px 20px; margin-top:10px; border-radius:5px; cursor:pointer; }
+        .game-card button:hover { background:#e03e00; }
+        footer { text-align:center; padding:15px; background:#333; color:#fff; margin-top:20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Game Code Sudan</h1>
+        <p>أفضل موقع لشحن الألعاب والبطاقات</p>
+    </header>
+
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="games.html">الألعاب</a>
+        <a href="cards.html">البطاقات الدولية</a>
+        <a href="payment.html">طرق الدفع</a>
+        <a href="contact.html">تواصل معنا</a>
+    </nav>
+
+    <div class="container">
+        <h2>أشهر الألعاب للشحن الآن</h2>
+        <div class="game-card">
+            <img src="images/freefire.jpg" alt="فري فاير">
+            <h3>Free Fire</h3>
+            <button onclick="window.location.href='games.html#freefire'">اشحن الآن</button>
+        </div>
+        <div class="game-card">
+            <img src="images/pubg.jpg" alt="ببجي موبايل">
+            <h3>PUBG Mobile</h3>
+            <button onclick="window.location.href='games.html#pubg'">اشحن الآن</button>
+        </div>
+        <div class="game-card">
+            <img src="images/cod.jpg" alt="Call of Duty">
+            <h3>Call of Duty</h3>
+            <button onclick="window.location.href='games.html#cod'">اشحن الآن</button>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Game Code Sudan | جميع الحقوق محفوظة
+    </footer>
+</body>
+</html>
